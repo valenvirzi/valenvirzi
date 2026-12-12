@@ -21,8 +21,8 @@ Software developer focused on building production-ready web applications with **
 | Project | Scope & Engineering Highlights | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **B2B Ordering & Delivery Platform** | Mobile-first wholesale ordering portal replacing manual order flows with tiered catalogs, delivery routing, digital remitos, and account tracking. | Next.js, TypeScript, PostgreSQL, Tailwind CSS | [Overview](https://valentin-virzi.vercel.app/) |
-| **DevLife** | Interactive IT career simulator featuring typed state flows, dynamic data visualizations, client-side routing, and full EN/ES localization. | React, TypeScript, Vite, TanStack Router, Chart.js, i18next | [Live Demo](https://dev-life-sim.vercel.app) · [Code](https://github.com/your-username/dev-life) |
-| **LoadUp** | Strength-training barbell plate calculator and progressive overload tracker engineered with persistent client state and responsive mobile UX. | React, TypeScript, Zustand, Tailwind CSS, Vite | [Live Demo](https://load-up-valentin-virzi.vercel.app) · [Code](https://github.com/your-username/load-up) |
+| **DevLife** | Interactive IT career simulator featuring typed state flows, dynamic data visualizations, client-side routing, and full EN/ES localization. | React, TypeScript, Vite, TanStack Router, Chart.js, i18next | [Live Demo](https://dev-life-sim.vercel.app) · [Code](https://github.com/valenvirzi/dev-life) |
+| **LoadUp** | Strength-training barbell plate calculator and progressive overload tracker engineered with persistent client state and responsive mobile UX. | React, TypeScript, Zustand, Tailwind CSS, Vite | [Live Demo](https://load-up-valentin-virzi.vercel.app) · [Code](https://github.com/valenvirzi/load-up) |
 
 ---
 
