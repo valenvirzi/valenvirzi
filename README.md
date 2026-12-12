@@ -5,7 +5,7 @@ Open to Full-Stack, Frontend, and Software Developer roles (Remote / Hybrid)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white)](https://valentin-virzi.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentin-virzi)
-[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:v.virzi@hotmail.com)
 [![Resume](https://img.shields.io/badge/Resume_PDF-444444?style=flat-square&logo=readthedocs&logoColor=white)](https://valentin-virzi.vercel.app/)
 
 ---
